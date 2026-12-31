@@ -1,32 +1,32 @@
 Package: local.ipodtube.touch
 Name: AssistTouch
-Version: 0.2.0
+Version: 0.3.0
 Architecture: iphoneos-arm
 Section: Tweaks
 Priority: optional
-Depends: mobilesubstrate, firmware (>= 3.0), firmware (<< 4.0)
+Depends: mobilesubstrate, firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
-Installed-Size: 33
-Description: Nut noi cho iOS 3: Home, khoa may, tang giam am luong
-Filename: ./debs/AssistTouch_0.2.0.deb
-Size: 20910
-MD5sum: 684415f590d1e7a74d5e271b5b92a588
-SHA1: dc9b72048045405d30d7948f7ade75f9284b2780
-SHA256: b76a6fc429e8957c9ead58569b901db6a3561d67f0132823fafe2762ff6eb9d7
+Installed-Size: 59
+Description: Nut noi cho iOS 3 va 4: Home, khoa may, tang giam am luong
+Filename: ./debs/AssistTouch_0.3.0.deb
+Size: 46444
+MD5sum: 90d595ce236e4f96e6e5b94fa6be6a7a
+SHA1: dea8a23c0585e0b4a26ce78064ec23f45c1873db
+SHA256: ce48c97866f5c4f1d0cacbcc2e75cecca6d03b786f4bc02d962f6b1ec00519f6
 
 Package: local.ipodtube.app
 Name: iPodTube
-Version: 0.2.2
+Version: 0.3.0
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
-Depends: firmware (>= 3.1)
+Depends: firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
-Installed-Size: 192
-Description: Nghe YouTube Music tren iPod Touch 1 qua server rieng
-Filename: ./debs/iPodTube_0.2.2.deb
-Size: 72116
-MD5sum: 3fc8254a4e786008f604bf7d959d8923
-SHA1: 7e1b361d3dbf19c2263c7a63633517cae96181da
-SHA256: 09c26f689a8a07d8270211f788e77ea778ba3aa7c91dca5a2027b4e709930c85
+Installed-Size: 221
+Description: Nghe YouTube Music tren iOS 3 va 4 qua server rieng
+Filename: ./debs/iPodTube_0.3.0.deb
+Size: 101720
+MD5sum: 6a245536524c244c58c68039bf41914b
+SHA1: acf956aae075613086ac7b2d0c864e978dfe137b
+SHA256: d663261a3a8d3007ed847cbee129b1426ae44f7c8cdd69ab61ffb637045518ae
 
