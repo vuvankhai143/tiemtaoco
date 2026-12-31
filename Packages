@@ -32,17 +32,17 @@ SHA256: 688e11116a3d2d85d89a267d9bfef95b4d179d3a8d9b66ae338beee09aecd250
 
 Package: local.ipodtube.video
 Name: TubeVideo
-Version: 0.2.1
+Version: 0.3.0
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
 Depends: firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
-Installed-Size: 92
+Installed-Size: 121
 Description: Xem video YouTube tren iOS 3 va 4 qua server rieng
-Filename: ./debs/TubeVideo_0.2.1.deb
-Size: 39740
-MD5sum: 37764987ab674b014073a1af98bd9e97
-SHA1: ceb5fa2f90f16093d973e2dc73babeef0a28d6ee
-SHA256: b9859763767770dbd6c4eec0ff4cf8ac846030b54e94450642352a7ba66f1b08
+Filename: ./debs/TubeVideo_0.3.0.deb
+Size: 54474
+MD5sum: 60b8d0a02b7d451cb30c3b67cc8491c1
+SHA1: 732f44f9180b9bb007b6de7b4ca54f2cf10b20c0
+SHA256: 47642192c3dfade5e14f59cf960f4a9dc0d34554a6ec154cd8220a5fbaf31517
 
