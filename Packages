@@ -1,6 +1,6 @@
 Package: local.ipodtube.touch
 Name: AssistTouch
-Version: 0.3.0
+Version: 0.3.1
 Architecture: iphoneos-arm
 Section: Tweaks
 Priority: optional
@@ -8,15 +8,15 @@ Depends: mobilesubstrate, firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
 Installed-Size: 59
 Description: Nut noi cho iOS 3 va 4: Home, khoa may, tang giam am luong
-Filename: ./debs/AssistTouch_0.3.0.deb
-Size: 46444
-MD5sum: 90d595ce236e4f96e6e5b94fa6be6a7a
-SHA1: dea8a23c0585e0b4a26ce78064ec23f45c1873db
-SHA256: ce48c97866f5c4f1d0cacbcc2e75cecca6d03b786f4bc02d962f6b1ec00519f6
+Filename: ./debs/AssistTouch_0.3.1.deb
+Size: 46446
+MD5sum: 3be2aa6a7c16bbb30b2e0217b9157366
+SHA1: 9fb60bafc6f6961973aef08587ca04a7d78c68ff
+SHA256: 525f1d23c37507cb1ded142480afe4a471200349719ee51b09acdc7fbcf086c0
 
 Package: local.ipodtube.app
 Name: iPodTube
-Version: 0.3.0
+Version: 0.4.0
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
@@ -24,9 +24,9 @@ Depends: firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
 Installed-Size: 221
 Description: Nghe YouTube Music tren iOS 3 va 4 qua server rieng
-Filename: ./debs/iPodTube_0.3.0.deb
-Size: 101720
-MD5sum: 6a245536524c244c58c68039bf41914b
-SHA1: acf956aae075613086ac7b2d0c864e978dfe137b
-SHA256: d663261a3a8d3007ed847cbee129b1426ae44f7c8cdd69ab61ffb637045518ae
+Filename: ./debs/iPodTube_0.4.0.deb
+Size: 102310
+MD5sum: 0f38df3accb5e0c7fc0ceeb962291d39
+SHA1: 729606e639993a64897937b012d7d0caef943321
+SHA256: f4bc22987bb34f9c45347d00f134966675fd1fa00b76b604352b66a8ec5dc964
 
