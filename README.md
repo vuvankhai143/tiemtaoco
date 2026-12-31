@@ -1,3 +1,5 @@
-# Repo Tiệm Táo Cổ
+# Nguồn Cydia Tiệm Táo Cổ
 
-Tweak và ứng dụng cho iOS cổ. Nội dung được web tự đồng bộ, đừng sửa tay.
+Địa chỉ: `http://repo.tiemtaoco.com`
+
+Các gói nằm trong `debs/`. Chỉ mục (`Packages*`, `Release`) do `app/publish.py` của project ipodtube sinh ra, đừng sửa tay.
