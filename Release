@@ -6,12 +6,12 @@ Codename: tiemtaoco
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Tweak và ứng dụng cho iOS cổ
-Date: Thu, 31 Dec 2026 07:07:43 UTC
+Date: Thu, 31 Dec 2026 07:16:24 UTC
 MD5Sum:
- 0262793450b17495a8cbc50d340f6ab7 1529 Packages
- 7d6ec29e5553f4c7f3f3497c34fbd0a7 720 Packages.gz
- 4eca5ea9e61bf903207d9fe0f0317206 843 Packages.bz2
+ afa69ca8f237dd1b54372a4c7834d519 1529 Packages
+ b6855fc8a013fc1b065e01d8da40c07e 716 Packages.gz
+ 9d52811c22d2db129f65d0440660fe03 836 Packages.bz2
 SHA256:
- 9457bcf5df6919e0a79289e252d22361b69f6537acd5324ea9907d1256d24478 1529 Packages
- db1301892e2e132338ee5a52c6f259407f1c55061a5ac67ebd44481d0b3e2982 720 Packages.gz
- 0cc8de2614da7945570fcfe43fd3551a5ccf169ca9d5002c8c457b85b5949d2e 843 Packages.bz2
+ d8799147184110739d15eb9e9ef6fdd31d4321579bc5fedc6dc7caeab620175a 1529 Packages
+ 0309ef8ce57272f98cd3a69a8a60f09ca7418c93e93ea652fee911778aafd22b 716 Packages.gz
+ 5fdd9847d4af22a9a10b0476d443638421792ef087727fb3407dcb786a7b94f0 836 Packages.bz2
