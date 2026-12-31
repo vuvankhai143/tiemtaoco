@@ -16,17 +16,17 @@ SHA256: 198ce1a807f55664f35c9b0a67b92944855d588e8b6c256be83a2b7b14f15b3a
 
 Package: local.ipodtube.app
 Name: iPodTube
-Version: 0.5.1
+Version: 0.5.2
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
 Depends: firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
-Installed-Size: 292
+Installed-Size: 296
 Description: Nghe YouTube Music tren iOS 3 va 4 qua server rieng
-Filename: ./debs/iPodTube_0.5.1.deb
-Size: 152338
-MD5sum: 6994061c86dc20880933191250bd858e
-SHA1: ddb6929457538865ea894a3a1b9212f1af43dcea
-SHA256: 4b83496193f33049a1830607376a480e77d1270bd356731fe6e95ff4bee5f9b7
+Filename: ./debs/iPodTube_0.5.2.deb
+Size: 156556
+MD5sum: 35555119da2ece6ca1a562c78851d545
+SHA1: fc14833b22bf6e285fb416f1f28ebe3d47c16eb6
+SHA256: 332be32b89a47f4245c33420aac2a31ebc700c3222429470a2cde32f9d36d8da
 
