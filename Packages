@@ -15,8 +15,8 @@ SHA1: 3b647da00fe1dd07946669d373aae6587b23e6a0
 SHA256: c7abfadea598508eb437ef0e7b51570a6da8718c678391b7a95bc9fef4fb515f
 
 Package: local.ipodtube.app
-Name: iPodTube
-Version: 0.5.3
+Name: TubeMusic
+Version: 0.5.4
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
@@ -24,9 +24,25 @@ Depends: firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
 Installed-Size: 236
 Description: Nghe YouTube Music tren iOS 3 va 4 qua server rieng
-Filename: ./debs/iPodTube_0.5.3.deb
-Size: 119432
-MD5sum: 5d2d6b1c2073ae23447f8e2312746a71
-SHA1: 359987d41ad7b5fe67f23ca0d83d1c75261a8872
-SHA256: 28d47a991d80a7b9691da20fd40d65f45b6e90af31663bb765738ee70c4a37ef
+Filename: ./debs/TubeMusic_0.5.4.deb
+Size: 119464
+MD5sum: f30f6b6b35fbe75c298fe2c1e52f3d48
+SHA1: 7c6305d944d216ee25c5cf2313c009d03ad8e514
+SHA256: 688e11116a3d2d85d89a267d9bfef95b4d179d3a8d9b66ae338beee09aecd250
+
+Package: local.ipodtube.video
+Name: TubeVideo
+Version: 0.1.0
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 3.1), firmware (<< 5.0)
+Maintainer: Khai <khai@localhost>
+Installed-Size: 92
+Description: Xem video YouTube tren iOS 3 va 4 qua server rieng
+Filename: ./debs/TubeVideo_0.1.0.deb
+Size: 38114
+MD5sum: 2a066dffdb641125e9deaf1eb39c4b81
+SHA1: e14f2e851ac305cea99cda2e32b6e28b5ffb606b
+SHA256: 6988a47a3f1ab7f6deea5c9011cc45672d779def77f03581078e25d08aa74ab2
 
