@@ -1,6 +1,6 @@
 Package: local.ipodtube.touch
 Name: AssistTouch
-Version: 0.3.2
+Version: 0.3.3
 Architecture: iphoneos-arm
 Section: Tweaks
 Priority: optional
@@ -8,11 +8,11 @@ Depends: mobilesubstrate, firmware (>= 3.1), firmware (<< 5.0)
 Maintainer: Khai <khai@localhost>
 Installed-Size: 59
 Description: Nut noi cho iOS 3 va 4: Home, khoa may, tang giam am luong
-Filename: ./debs/AssistTouch_0.3.2.deb
-Size: 46890
-MD5sum: 8afee71227d181f12f9d37ca4a26aaa8
-SHA1: 402cffbd26a78a7e86bd1c6abda458d2fff182d5
-SHA256: 198ce1a807f55664f35c9b0a67b92944855d588e8b6c256be83a2b7b14f15b3a
+Filename: ./debs/AssistTouch_0.3.3.deb
+Size: 46496
+MD5sum: 2a7c21707f7b7fdf08ef19988f946108
+SHA1: 3b647da00fe1dd07946669d373aae6587b23e6a0
+SHA256: c7abfadea598508eb437ef0e7b51570a6da8718c678391b7a95bc9fef4fb515f
 
 Package: local.ipodtube.app
 Name: iPodTube
